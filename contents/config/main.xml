@@ -58,10 +58,10 @@
             <default>false</default>
         </entry>
         <entry name="paneldynamicHighcolor" type="String">
-            <default>#45bf48</default><!-- weird color choice, you might know I took it from somewhere... this is from the wiki btw -->
+            <default>#44c549</default><!-- weird color choice, you might know I took it from somewhere... this is from the wiki btw -->
         </entry>
         <entry name="paneldynamicMidcolor" type="String">
-            <default>#ffff00</default>
+            <default>#fefd48</default>
         </entry>
         <entry name="paneldynamicLowcolor" type="String">
             <default>#fd575b</default>
@@ -124,10 +124,10 @@
             <default>false</default>
         </entry>
         <entry name="popupdynamicHighcolor" type="String">
-            <default>#43c449</default>
+            <default>#44c549</default>
         </entry>
         <entry name="popupdynamicMidcolor" type="String">
-            <default>#ffff00</default>
+            <default>#fefd48</default>
         </entry>
         <entry name="popupdynamicLowcolor" type="String">
             <default>#fd575b</default>
@@ -162,10 +162,10 @@
             <default>90</default>
         </entry>
         <entry name="healthGoodPercent" type="Int">
-            <default>70</default>
+            <default>80</default>
         </entry>
         <entry name="healthOkPercent" type="Int">
-            <default>50</default>
+            <default>70</default>
         </entry>
     </group>
 </kcfg>

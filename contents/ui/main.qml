@@ -85,7 +85,7 @@ PlasmoidItem {
         id: getBatHealth
         engine: "executable"
         connectedSources: []
-        interval: 60000
+        interval: 300000
         onNewData: (sourceName, data) => {
             var output = data["stdout"].trim() || "";
 

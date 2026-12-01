@@ -7,6 +7,7 @@ import org.kde.plasma.plasma5support as Plasma5Support
 Item {
     id: sleepBlockerRoot
     property bool blockSleep: true
+    property bool inBlockingMenu
     property var blockinglist: []
     property int uid: 0
     property bool hasBlocker: false
@@ -52,7 +53,7 @@ Item {
     Plasma5Support.DataSource {
         id: sleepchk
         engine: "executable"
-        interval: 2000
+        interval: sleepBlockerRoot.inBlockingMenu ? 2000 : 0
         connectedSources: []
         onNewData: (sourceName, data) => {
             if (sourceName.includes("dbus-send")) {
@@ -142,7 +143,7 @@ Item {
                 let rawWhy = parsedshit[i + 1] || ""; // string "Playing video: "BFDI:TPOT S5E22: Suite Escape" (Object show fan caught in 8K UltraHD)
                 // string zen
                 let name = rawName.substring(rawName.indexOf('"') + 1, rawName.lastIndexOf('"'));
-                // string Playing video: "Cách làm Phở gà chuẩn vị Hà Nội"
+                // string "Playing video: Cách làm Phở gà chuẩn vị Hà Nội"
                 let why = rawWhy.substring(rawWhy.indexOf('"') + 1, rawWhy.lastIndexOf('"'));
                 //console.log(name)
 
@@ -168,6 +169,7 @@ Item {
                 }
             }
             sleepBlockerRoot.appList = newApps; // push the list
+            console.log(newApps)
 
             // if no more then remove
             for (let appchoose = appListModel.count - 1; appchoose >= 0; appchoose--) {

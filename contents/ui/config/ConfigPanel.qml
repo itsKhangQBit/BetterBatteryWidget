@@ -182,13 +182,11 @@ ScrollView {
                     id: panelfontWeight
                     from: 100
                     to: 900
-                    stepSize: 100
                     Layout.fillWidth: true
                     Layout.minimumWidth: 120
-                    snapMode: Slider.SnapOnRelease
                 }
                 PlasmaComponents.Label {
-                    text: panelfontWeight.value
+                    text: parseInt(panelfontWeight.value, 10)
 
                     // reserves fixed width so the slider doesn't jitter as numbers change
                     Layout.minimumWidth: Kirigami.Units.gridUnit * 2

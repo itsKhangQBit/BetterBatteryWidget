@@ -28,6 +28,7 @@ Item {
 
     SleepBlocker {
         id: sleepBlockerRoot
+        inBlockingMenu: popupRoot.inBlockingMenu
     }
 
     Peripherals {
@@ -325,7 +326,6 @@ Item {
 
                 PlasmaComponents.Label {
                     text: widgetdata.timeleft
-                    opacity: 0.7
                     Layout.topMargin: 3
                     visible: Plasmoid.configuration.timeLeft && !widgetdata.isFull
                 }
@@ -340,7 +340,6 @@ Item {
                 PlasmaComponents.Label {
                     text: widgetdata.health
                     visible: Plasmoid.configuration.healthLeft
-                    opacity: 0.7
                     color: {
                         let healthInt = parseInt(widgetdata.health);
 
@@ -410,17 +409,6 @@ Item {
             // pin those shits to the bottom
             Layout.alignment: Qt.AlignBottom
 
-            // caffeine mode
-            PlasmaComponents.Switch {
-                id: caffeineButton
-                icon.name: sleepBlockerRoot.blockSleep ? "system-suspend-inhibited" : "system-suspend-uninhibited"
-                text: i18n("Block sleep & screen lock")
-                checked:sleepBlockerRoot.blockSleep
-                onToggled: {
-                    sleepBlockerRoot.runCafe()
-                }
-            }
-
             PlasmaComponents.Label {
                 text: i18n("Apps blocking sleep / screen lock")
                 opacity: !sleepBlockerRoot.hasBlocker ? 0 : (clickArea.pressed ? 0.5 : (clickArea.containsMouse ? 0.7 : 1.0))
@@ -439,6 +427,17 @@ Item {
 
                 Behavior on opacity {
                     NumberAnimation { duration: 150 }
+                }
+            }
+
+            // caffeine mode
+            PlasmaComponents.Switch {
+                id: caffeineButton
+                icon.name: sleepBlockerRoot.blockSleep ? "system-suspend-inhibited" : "system-suspend-uninhibited"
+                text: i18n("Block sleep & screen lock")
+                checked:sleepBlockerRoot.blockSleep
+                onToggled: {
+                    sleepBlockerRoot.runCafe()
                 }
             }
 
