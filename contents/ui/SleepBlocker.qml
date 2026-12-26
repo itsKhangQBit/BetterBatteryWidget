@@ -53,7 +53,7 @@ Item {
     Plasma5Support.DataSource {
         id: sleepchk
         engine: "executable"
-        interval: sleepBlockerRoot.inBlockingMenu ? 2000 : 0
+        interval: sleepBlockerRoot.inBlockingMenu ? 2000 : 10000
         connectedSources: []
         onNewData: (sourceName, data) => {
             if (sourceName.includes("dbus-send")) {

@@ -155,12 +155,12 @@ Item {
                 horizontalAlignment: Text.AlignRight
 
                 Behavior on opacity {
-                    NumberAnimation { duration: 400 }
+                    NumberAnimation { duration: 200 }
                 }
                 Behavior on Layout.preferredWidth {
                     NumberAnimation {
-                        duration: 400
-                        easing.type: Easing.InOutCubic
+                        duration: 200
+                        easing.type: Easing.InOutExpo
                     }
                 }
             }
@@ -173,13 +173,13 @@ Item {
                 clip: true
 
                 Behavior on opacity {
-                    NumberAnimation { duration: 400 }
+                    NumberAnimation { duration: 200 }
                 }
 
                 Behavior on Layout.preferredWidth {
                     NumberAnimation {
-                        duration: 400
-                        easing.type: Easing.InOutCubic
+                        duration: 300
+                        easing.type: Easing.InOutExpo
                     }
                 }
 
@@ -257,7 +257,7 @@ Item {
         visible: opacity > 0
 
         Behavior on opacity {
-            NumberAnimation { duration: 400 }
+            NumberAnimation { duration: 100 }
         }
 
         // battery percentage
@@ -552,13 +552,13 @@ Item {
         height: mainLayout.height
 
         Behavior on opacity {
-            NumberAnimation { duration: 400 }
+            NumberAnimation { duration: 200 }
         }
 
         Behavior on x {
             NumberAnimation {
                 duration: 400
-                easing.type: popupRoot.inBlockingMenu ? Easing.InCubic : Easing.OutCubic
+                easing.type: popupRoot.inBlockingMenu ? Easing.InExpo : Easing.OutExpo
             }
         }
 
@@ -604,7 +604,7 @@ Item {
                     // add is also the same, how unfortunate
 
                     displaced: Transition {
-                        NumberAnimation { properties: "y"; duration: 250; easing.type: Easing.OutCubic }
+                        NumberAnimation { properties: "y"; duration: 100; easing.type: Easing.OutCubic }
                     }
 
                     delegate: PlasmaComponents.Label {
@@ -630,15 +630,15 @@ Item {
 
                         Component.onCompleted: {
                             opacity = Qt.binding(() => bye ? 0 : 1)
-                            height = Qt.binding(() => bye ? 0 : 72)
+                            height = Qt.binding(() => bye ? 0 : implicitHeight)
                             yoff = Qt.binding(() => bye ? -10 : 0)
                         }
 
-                        Behavior on opacity { NumberAnimation { duration: 250 } } // fades faster than be clipped
+                        Behavior on opacity { NumberAnimation { duration: 100 } } // fades faster than be clipped
 
                         Behavior on height {
                             NumberAnimation {
-                                duration: 250
+                                duration: 100
                                 easing.type: bye ? Easing.InQuad : Easing.OutQuad
                                 onRunningChanged: {
                                     if (!running && delegateRoot.bye) {
@@ -650,7 +650,7 @@ Item {
 
                         Behavior on yoff {
                             NumberAnimation {
-                                duration: 250
+                                duration: 100
                                 easing.type: bye ? Easing.InQuad : Easing.OutQuad
                             }
                         }
