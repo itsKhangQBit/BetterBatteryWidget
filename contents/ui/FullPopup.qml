@@ -45,15 +45,15 @@ Item {
             powerexec = data["stdout"].trim() || "";
             // if TLP, choose pwrmgrBackend as tlp, otherwise choose power-profiles-deamon
             // i'm lucky to include else if before, so this tuned addition ain't that much of a hassle
-            if (output.includes("tlp")) {
+            if (powerexec.includes("tlp")) {
                 pwrmgrBackend = "tlp";
                 batStatus.runCMD("tlp-stat -s | grep 'Mode'");
-            } else if (output.includes("powerprofilesctl")) {
+            } else if (powerexec.includes("powerprofilesctl")) {
                 pwrmgrBackend = "ppd";
-                batStatus.runCMD("powerprofilesctl list | grep '*'");
-            } else if (output.includes("tuned-adm")) {
+                batStatus.runCMD(powerexec + " list | grep '*'");
+            } else if (powerexec.includes("tuned-adm")) {
                 pwrmgrBackend = "tuned";
-                batStatus.runCMD(output + " active");
+                batStatus.runCMD(powerexec + " active");
             }
         }
 
