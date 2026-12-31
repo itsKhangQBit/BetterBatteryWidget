@@ -15,6 +15,7 @@ Item {
     property int ispwrSave: 0 // we can also use int for bool: false is 0, true is 1 (this will be used for the TLP switch)
     property var widgetdata: root
     property alias batMgr: batMgr
+    property string powerexec: ""
 
     implicitWidth: Math.max(headers.implicitWidth, mainLayout.implicitWidth)
     implicitHeight: mainLayout.implicitHeight + headers.implicitHeight
@@ -39,16 +40,20 @@ Item {
         id: batMgr
         engine: "executable"
         connectedSources: []
-        interval: 5000
+        interval: 50000
         onNewData: (sourceName, data) => {
-            var output = data["stdout"] || "";
+            powerexec = data["stdout"].trim() || "";
             // if TLP, choose pwrmgrBackend as tlp, otherwise choose power-profiles-deamon
-            if (output.includes("/usr/sbin/tlp") || output.includes("/usr/bin/tlp")) {
+            // i'm lucky to include else if before, so this tuned addition ain't that much of a hassle
+            if (output.includes("tlp")) {
                 pwrmgrBackend = "tlp";
                 batStatus.runCMD("tlp-stat -s | grep 'Mode'");
-            } else if (output.includes("/usr/bin/powerprofilesctl")) {
+            } else if (output.includes("powerprofilesctl")) {
                 pwrmgrBackend = "ppd";
                 batStatus.runCMD("powerprofilesctl list | grep '*'");
+            } else if (output.includes("tuned-adm")) {
+                pwrmgrBackend = "tuned";
+                batStatus.runCMD(output + " active");
             }
         }
 
@@ -71,8 +76,16 @@ Item {
                 } else if (output.includes("AC")) {
                     popupRoot.ispwrSave = 0;
                 }
-            } else if (sourceName.includes("powerprofilesctl")) {
+            } else if (sourceName.includes("powerprofilesctl") ) {
                 if (output.includes("power-saver")) {
+                    popupRoot.ispwrSave = 0;
+                } else if (output.includes("balanced")) {
+                    popupRoot.ispwrSave = 1;
+                } else if (output.includes("performance")) {
+                    popupRoot.ispwrSave = 2;
+                }
+            } else if (sourceName.includes("tuned-adm") ) {
+                if (output.includes("powersave")) {
                     popupRoot.ispwrSave = 0;
                 } else if (output.includes("balanced")) {
                     popupRoot.ispwrSave = 1;
@@ -104,6 +117,7 @@ Item {
         // is there TLP or power-profiles-daemon
         popupRoot.batMgr.check("which tlp");
         popupRoot.batMgr.check("which powerprofilesctl");
+        popupRoot.batMgr.check("which tuned-adm");
         widgetdata.getBatHealth.get("upower -i $(upower -e | grep battery | head -n 1) | awk -F: '/^ *capacity:/ {print $2}' | tr -d ' %' | tr ',' '.'");
         sleepBlockerRoot.chkCafeStat();
         sleepBlockerRoot.getBlockerList();
@@ -125,6 +139,10 @@ Item {
         else if (pwrmgrBackend === "ppd") {
             let profile = ["power-saver", "balanced", "performance"]
             batSet.set("powerprofilesctl set " + profile[state]);
+        }
+        else if (pwrmgrBackend === "tuned") {
+            let profile = ["powersave", "balanced", "throughput-performance"]
+            batSet.set("tuned-adm profile " + profile[state]);
         }
         // if no pwrmgrBackend, just log cause we can't set anything
         else {
@@ -456,7 +474,7 @@ Item {
 
             // slider for pwr profiles (ppd)
             ColumnLayout {
-                visible: popupRoot.pwrmgrBackend === "ppd"
+                visible: (popupRoot.pwrmgrBackend === "ppd" || popupRoot.pwrmgrBackend === "tuned")
 
                 Layout.fillWidth: true
 
@@ -481,14 +499,14 @@ Item {
                 PlasmaComponents.Slider {
                     id: pwrpflevel
                     Layout.fillWidth: true
-                    enabled: popupRoot.pwrmgrBackend === "ppd"
+                    enabled: popupRoot.pwrmgrBackend === "ppd" || popupRoot.pwrmgrBackend === "tuned"
                     from: 0
                     to: 2
-                    value: popupRoot.pwrmgrBackend === "ppd" ? popupRoot.ispwrSave : 0;
+                    value: popupRoot.pwrmgrBackend === "ppd" || popupRoot.pwrmgrBackend === "tuned" ? popupRoot.ispwrSave : 0;
                     stepSize: 1
                     snapMode: Slider.SnapOnRelease
-                    onMoved: {
-                        popupRoot.batSaver(value);
+                    onPressedChanged: {
+                        if(!pressed) popupRoot.batSaver(value);
                     }
                 }
 
