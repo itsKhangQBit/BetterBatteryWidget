@@ -22,7 +22,7 @@
         ],
         "Category": "Battery",
         "Description": "Just another simple battery plasmoid.",
-        "Icon": "battery-working",
+        "Icon": "/betterbatteryicon.png",
         "Id": "com.itsKhang.betterbatterywidget",
         "License": "GPL-2.0+",
         "Name": "Better battery widget",
