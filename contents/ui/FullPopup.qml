@@ -16,6 +16,15 @@ Item {
     property var widgetdata: root
     property alias batMgr: batMgr
     property string powerexec: ""
+    property string percentcolor: {
+        if (Plasmoid.configuration.popupadaptiveColor) return Kirigami.Theme.textColor;
+        if (!Plasmoid.configuration.popupcustomcolor) return Plasmoid.configuration.popuppercentColor || Kirigami.Theme.textColor;
+        let percentInt = parseInt(widgetdata.percent, 10)
+        if (isNaN(percentInt)) return Kirigami.Theme.textColor // what the hell is the percentage
+            if (percentInt >= Plasmoid.configuration.popupMidpercent) return Plasmoid.configuration.popupdynamicHighcolor // still going strong
+                if (percentInt >= Plasmoid.configuration.popupLowpercent) return Plasmoid.configuration.popupdynamicMidcolor
+                    return Plasmoid.configuration.popupdynamicLowcolor // go charge, emergencyyyyyy
+    }
 
     implicitWidth: Math.max(headers.implicitWidth, mainLayout.implicitWidth)
     implicitHeight: mainLayout.implicitHeight + headers.implicitHeight
@@ -135,12 +144,10 @@ Item {
         if (pwrmgrBackend === "tlp") {
             let cmd = state ? "pkexec tlp bat" : "pkexec tlp ac";
             batSet.set(cmd);
-        }
-        else if (pwrmgrBackend === "ppd") {
+        } else if (pwrmgrBackend === "ppd") {
             let profile = ["power-saver", "balanced", "performance"]
             batSet.set("powerprofilesctl set " + profile[state]);
-        }
-        else if (pwrmgrBackend === "tuned") {
+        } else if (pwrmgrBackend === "tuned") {
             let profile = ["powersave", "balanced", "throughput-performance"]
             batSet.set("tuned-adm profile " + profile[state]);
         }
@@ -217,6 +224,7 @@ Item {
                         text: widgetdata.percent + "%"
                         font.bold: true
                         font.pixelSize: 16
+                        color: popupRoot.percentcolor
                     }
                 }
             }
@@ -301,14 +309,7 @@ Item {
                     if (isNaN(percentInt)) return 0.8;
                     return 1
                 }
-                color: {
-                    if (!Plasmoid.configuration.popupcustomcolor) return Plasmoid.configuration.popuppercentColor || Kirigami.Theme.textColor;
-                    let percentInt = parseInt(widgetdata.percent, 10)
-                    if (isNaN(percentInt)) return Kirigami.Theme.textColor // what the hell is the percentage
-                        if (percentInt >= Plasmoid.configuration.popupMidpercent) return Plasmoid.configuration.popupdynamicHighcolor // still going strong
-                            if (percentInt >= Plasmoid.configuration.popupLowpercent) return Plasmoid.configuration.popupdynamicMidcolor
-                                return Plasmoid.configuration.popupdynamicLowcolor // go charge, emergencyyyyyy
-                }
+                color: popupRoot.percentcolor
                 font.weight: Plasmoid.configuration.popupfontWeight
                 font.italic: Plasmoid.configuration.popupfontItalic
                 font.underline: Plasmoid.configuration.popupfontUnderline
@@ -502,7 +503,7 @@ Item {
                     enabled: popupRoot.pwrmgrBackend === "ppd" || popupRoot.pwrmgrBackend === "tuned"
                     from: 0
                     to: 2
-                    value: popupRoot.pwrmgrBackend === "ppd" || popupRoot.pwrmgrBackend === "tuned" ? popupRoot.ispwrSave : 0;
+                    value: (popupRoot.pwrmgrBackend === "ppd" || popupRoot.pwrmgrBackend === "tuned") ? popupRoot.ispwrSave : 0;
                     stepSize: 1
                     snapMode: Slider.SnapOnRelease
                     onPressedChanged: {

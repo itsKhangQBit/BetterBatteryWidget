@@ -17,6 +17,7 @@ ScrollView {
     property alias cfg_panelfontSize: panelfontSize.value
     property alias cfg_panelfontWeight: panelfontWeight.value
     property alias cfg_panelpercentColor: panelcolorPicker.color
+    property alias cfg_paneladaptiveColor: paneladaptiveColor.checked
     property alias cfg_panelfontItalic: panelfontItalic.checked
     property alias cfg_panelfontUnderline: panelfontUnderline.checked
     property alias cfg_paneliconSize: paneliconSize.value
@@ -244,6 +245,11 @@ ScrollView {
                 // save my color pls
                 onColorChanged: cfg_panelpercentColor = color.toString()
             }
+        }
+
+        CheckBox {
+            id: paneladaptiveColor
+            Kirigami.FormData.label: i18n("Adaptive color based on system theme:")
         }
 
         ColumnLayout {

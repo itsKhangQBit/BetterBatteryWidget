@@ -36,6 +36,9 @@
         <entry name="panelpercentColor" type="String">
             <default>#ffffff</default>
         </entry>
+        <entry name="paneladaptiveColor" type="Bool">
+            <default>true</default>
+        </entry>
         <entry name="panelfontItalic" type="Bool">
             <default>false</default>
         </entry>
@@ -107,6 +110,9 @@
         </entry>
         <entry name="popuppercentColor" type="String">
             <default>#ffffff</default>
+        </entry>
+        <entry name="popupadaptiveColor" type="Bool">
+            <default>true</default>
         </entry>
         <entry name="popupfontItalic" type="Bool">
             <default>false</default>

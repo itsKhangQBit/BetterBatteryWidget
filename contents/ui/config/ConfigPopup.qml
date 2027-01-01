@@ -17,6 +17,7 @@ ScrollView {
     property alias cfg_popupfontSize: popupfontSize.value
     property alias cfg_popupfontWeight: popupfontWeight.value
     property alias cfg_popuppercentColor: popupcolorPicker.color
+    property alias cfg_popupadaptiveColor: popupadaptiveColor.checked
     property alias cfg_popupfontItalic: popupfontItalic.checked
     property alias cfg_popupfontUnderline: popupfontUnderline.checked
     property alias cfg_popuppercentPos: popupposSlider.value
@@ -264,6 +265,11 @@ ScrollView {
                 color: plasmoid.configuration.popuppercentColor
                 onColorChanged: cfg_popuppercentColor = color.toString()
             }
+        }
+
+        CheckBox {
+            id: popupadaptiveColor
+            Kirigami.FormData.label: i18n("Adaptive color based on system theme:")
         }
 
         ColumnLayout {

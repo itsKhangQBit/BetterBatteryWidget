@@ -130,6 +130,7 @@ PlasmoidItem {
                 text: root.percent + "%"
                 font.pixelSize: Plasmoid.configuration.panelfontSize
                 color: {
+                    if (Plasmoid.configuration.paneladaptiveColor) return Kirigami.Theme.textColor;
                     if (!Plasmoid.configuration.panelcustomcolor) return Plasmoid.configuration.panelpercentColor || Kirigami.Theme.textColor;
                     let percentInt = parseInt(root.percent, 10)
                     if (isNaN(percentInt)) return "#FFFFFF" // what the hell is the percentage
