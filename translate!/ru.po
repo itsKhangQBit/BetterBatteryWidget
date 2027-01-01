@@ -124,8 +124,9 @@ msgid "Font style:"
 msgstr "Начертание:"
 
 #: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+#, fuzzy
 msgid "Weight"
-msgstr ""
+msgstr "Справа"
 
 #: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
 msgid "Italic"
