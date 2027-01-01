@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: betterbatterywidget\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-23 10:52+0700\n"
+"POT-Creation-Date: 2027-01-01 17:12+0700\n"
 "PO-Revision-Date: 2026-08-24 13:26+0000\n"
 "Last-Translator: gallegonovato <gallegonovato@noreply.codeberg.org>\n"
 "Language-Team: Spanish <https://translate.codeberg.org/projects/"
@@ -161,6 +161,10 @@ msgstr "Cambiar el color en función del nivel de batería"
 #: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
 msgid "Fixed color:"
 msgstr "Color estático:"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Adaptive color based on system theme:"
+msgstr ""
 
 #: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
 msgid "Colors:"
@@ -347,12 +351,12 @@ msgid "Connected devices"
 msgstr "Dispositivos conectados"
 
 #: ../contents/ui/FullPopup.qml
-msgid "Block sleep & screen lock"
-msgstr "Impedir suspensión / bloqueo de pantalla"
-
-#: ../contents/ui/FullPopup.qml
 msgid "Apps blocking sleep / screen lock"
 msgstr "Aplicaciones que impiden la suspensión / bloqueo"
+
+#: ../contents/ui/FullPopup.qml
+msgid "Block sleep & screen lock"
+msgstr "Impedir suspensión / bloqueo de pantalla"
 
 #: ../contents/ui/FullPopup.qml
 msgid "Power saver"

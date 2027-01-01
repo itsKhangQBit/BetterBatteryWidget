@@ -1,4 +1,4 @@
-# Translation of betterbatterywidget in LANGUAGE
+# Translation of betterbatterywidget in ru
 # Copyright (C) 2026
 # This file is distributed under the same license as the betterbatterywidget package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: betterbatterywidget\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-06 11:29+0700\n"
+"POT-Creation-Date: 2027-01-01 17:12+0700\n"
 "PO-Revision-Date: 2026-08-26 15:25+0000\n"
 "Last-Translator: Xapitonov <xapitonov@noreply.codeberg.org>\n"
 "Language-Team: Russian <https://translate.codeberg.org/projects/"
@@ -89,7 +89,8 @@ msgid "Peripheral batteries:"
 msgstr "Батареи внешних устройств:"
 
 #: ../contents/ui/config/ConfigBehavior.qml
-msgid "Show battery level of connected Bluetooth devices (mouse, keyboards,...)"
+msgid ""
+"Show battery level of connected Bluetooth devices (mouse, keyboards,...)"
 msgstr ""
 "Показывать уровень заряда подключённых Bluetooth-устройств (мышей, клавиатур "
 "и т. д.)"
@@ -123,8 +124,8 @@ msgid "Font style:"
 msgstr "Начертание:"
 
 #: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
-msgid "Bold"
-msgstr "Полужирный"
+msgid "Weight"
+msgstr ""
 
 #: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
 msgid "Italic"
@@ -161,6 +162,10 @@ msgstr "Изменять цвет в зависимости от уровня з
 #: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
 msgid "Fixed color:"
 msgstr "Фиксированный цвет:"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Adaptive color based on system theme:"
+msgstr ""
 
 #: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
 msgid "Colors:"
@@ -247,7 +252,9 @@ msgid "Path:"
 msgstr "Путь:"
 
 #: ../contents/ui/config/ConfigPanel.qml
-msgid "Note: For a best-looking icon, you can shrink the SVG path so it fits in a 6x6 box!"
+msgid ""
+"Note: For a best-looking icon, you can shrink the SVG path so it fits in a "
+"6x6 box!"
 msgstr ""
 "Примечание: чтобы значок выглядел лучше, можно уменьшить SVG-путь, чтобы он "
 "помещался в рамку 6x6!"
@@ -345,12 +352,12 @@ msgid "Connected devices"
 msgstr "Подключённые устройства"
 
 #: ../contents/ui/FullPopup.qml
-msgid "Block sleep & screen lock"
-msgstr "Не давать системе переходить в спящий режим и блокировать экран"
-
-#: ../contents/ui/FullPopup.qml
 msgid "Apps blocking sleep / screen lock"
 msgstr "Приложения, блокирующие сон / блокировку экрана"
+
+#: ../contents/ui/FullPopup.qml
+msgid "Block sleep & screen lock"
+msgstr "Не давать системе переходить в спящий режим и блокировать экран"
 
 #: ../contents/ui/FullPopup.qml
 msgid "Power saver"
@@ -407,3 +414,6 @@ msgstr "До полной зарядки: %1"
 #: ../contents/ui/main.qml
 msgid "Time remaining: %1"
 msgstr "Оставшееся время: %1"
+
+#~ msgid "Bold"
+#~ msgstr "Полужирный"
