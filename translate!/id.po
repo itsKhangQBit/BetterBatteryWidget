@@ -1,0 +1,412 @@
+# Translation of betterbatterywidget in LANGUAGE
+# Copyright (C) 2027
+# This file is distributed under the same license as the betterbatterywidget package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: betterbatterywidget\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2027-01-01 17:12+0700\n"
+"PO-Revision-Date: 2027-01-01 15:45+0000\n"
+"Last-Translator: Kito <q1t0@noreply.codeberg.org>\n"
+"Language-Team: Indonesian <https://translate.codeberg.org/projects/"
+"betterbatterywidget_plasma/languages/id/>\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2026.12.2\n"
+
+#: ../metadata.desktop
+msgid "Better battery widget"
+msgstr "Gawit baterai yang lebih baik"
+
+#: ../contents/config/config.qml
+msgid "Panel appearance"
+msgstr "Tampilan panel"
+
+#: ../contents/config/config.qml
+msgid "Popup appearance"
+msgstr "Tampilan popup"
+
+#: ../contents/config/config.qml
+msgid "Applet behavior"
+msgstr "Perilaku applet"
+
+#: ../contents/ui/config/ConfigBehavior.qml
+msgid "Time display"
+msgstr "Tampilan waktu"
+
+#: ../contents/ui/config/ConfigBehavior.qml
+msgid "Format:"
+msgstr "Format:"
+
+#: ../contents/ui/config/ConfigBehavior.qml
+msgid "Simplified time (omit leading zero hour)"
+msgstr "Waktu yang disederhanakan (menghilangkan nol pengawal pada jam)"
+
+#: ../contents/ui/config/ConfigBehavior.qml
+msgid "Add leading zero before:"
+msgstr "Menambahkan nol pengawal sebelum:"
+
+#: ../contents/ui/config/ConfigBehavior.qml
+msgid "Hours"
+msgstr "Jam"
+
+#: ../contents/ui/config/ConfigBehavior.qml
+msgid "Minutes"
+msgstr "Menit"
+
+#: ../contents/ui/config/ConfigBehavior.qml
+msgid "Popup info"
+msgstr "Info popup"
+
+#: ../contents/ui/config/ConfigBehavior.qml
+msgid "Time remaining:"
+msgstr "Waktu yang tersisa:"
+
+#: ../contents/ui/config/ConfigBehavior.qml
+msgid "Show estimated time remaining"
+msgstr "Tampilkan estimasi waktu yang tersisa"
+
+#: ../contents/ui/config/ConfigBehavior.qml ../contents/ui/FullPopup.qml
+msgid "Battery health:"
+msgstr "Kesehatan baterai:"
+
+#: ../contents/ui/config/ConfigBehavior.qml
+msgid "Show battery health"
+msgstr "Tampilkan kesehatan baterai"
+
+#: ../contents/ui/config/ConfigBehavior.qml
+msgid "Peripherals"
+msgstr "Periferal"
+
+#: ../contents/ui/config/ConfigBehavior.qml
+msgid "Peripheral batteries:"
+msgstr "Baterai periferal:"
+
+#: ../contents/ui/config/ConfigBehavior.qml
+msgid "Show battery level of connected Bluetooth devices (mouse, keyboards,...)"
+msgstr ""
+"Tampilkan level baterai perangkat Bluetooth yang tersambung (tetikus, papan "
+"ketik,…)"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Percentage text"
+msgstr "Teks persentase"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Show percentage:"
+msgstr "Tampilkan persentase:"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Show"
+msgstr "Tampilkan"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Font family:"
+msgstr "Keluarga fon:"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Default"
+msgstr "Bawaan"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Font size:"
+msgstr "Ukuran fon:"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Font style:"
+msgstr "Gaya fon:"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Weight"
+msgstr "Berat"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Italic"
+msgstr "Miring"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Underline"
+msgstr "Garis bawah"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Position:"
+msgstr "Posisi:"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Align to the right"
+msgstr "Selaraskan ke kanan"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Padding:"
+msgstr "Bantalan:"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Percentage color"
+msgstr "Warna persentase"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Dynamic color:"
+msgstr "Warna dinamis:"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Change color based on battery level"
+msgstr "Ubah warna berdasarkan level baterai"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Fixed color:"
+msgstr "Warna tetap:"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Adaptive color based on system theme:"
+msgstr ""
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Colors:"
+msgstr "Warna:"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "High"
+msgstr "Tinggi"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Mid"
+msgstr "Sedang"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Low"
+msgstr "Rendah"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Switch to Mid color below:"
+msgstr "Ganti ke warna Sedang di bawah:"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "%"
+msgstr "%"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Switch to Low color below:"
+msgstr "Ganti ke warna Rendah di bawah:"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Icon"
+msgstr "Ikon"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Show icon:"
+msgstr "Tampilkan ikon:"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Icon size:"
+msgstr "Ukuran ikon:"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Orientation:"
+msgstr "Orientasi:"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Vertical battery icon"
+msgstr "Ikon baterai vertikal"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Charging indicator"
+msgstr "Indikator pengisian daya"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Custom indicator:"
+msgstr "Indikator kustom:"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Use a custom charging indicator"
+msgstr "Gunakan sebuah indikator pengisian daya kustom"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Color:"
+msgstr "Warna:"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "(also used in the popup)"
+msgstr "(juga digunakan di popup)"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Custom icon:"
+msgstr "Ikon kustom:"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Use a charging bolt instead of a plug"
+msgstr "Gunakan petir pengisian daya alih-lain colokan"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Use a custom SVG path (overrides the previous option)"
+msgstr "Gunakan jalur SVG kustom (mengambil alih opsi sebelumnya)"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Path:"
+msgstr "Jalur:"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Note: For a best-looking icon, you can shrink the SVG path so it fits in a 6x6 box!"
+msgstr ""
+"Catatan: Untuk sebuah ikon yang cantik, Anda dapat memperkecil jalur SVG "
+"agar cocok di kotak 6x6!"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "You can create your own SVG path here: "
+msgstr "Anda dapat membuat jalur SVG Anda sendiri di sini: "
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Save! (or press Enter in the text filed)"
+msgstr "Simpan! (atau tekan Enter di teks yang terisi)"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Rotate the indicator with the battery icon"
+msgstr "Rotasi indikator dengan ikon baterai"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "Left"
+msgstr "Kiri"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "Center"
+msgstr "Tengah"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "Right"
+msgstr "Kanan"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "Battery health color"
+msgstr "Warna kesehatan baterai"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "Great"
+msgstr "Bagus"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "Good"
+msgstr "Baik"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "Ok"
+msgstr "Oke"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "Bad"
+msgstr "Buruk"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "Switch to Good color below:"
+msgstr "Ganti ke warna Baik di bawah:"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "Switch to Ok color below:"
+msgstr "Ganti ke warna Oke di bawah:"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "Switch to Bad color below:"
+msgstr "Ganti ke warna Buruk di bawah:"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "Sleep blocker tab"
+msgstr "Tab pemblokir tidur"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "Title font size:"
+msgstr "Ukuran fon judul:"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "App list font size:"
+msgstr "Ukuran fon daftar aplikasi:"
+
+#: ../contents/ui/FullPopup.qml
+msgid "Battery percentage"
+msgstr "Persentase baterai"
+
+#: ../contents/ui/FullPopup.qml
+msgid "Back"
+msgstr "Kembali"
+
+#: ../contents/ui/FullPopup.qml
+msgid "Keep applet popup open"
+msgstr "Jaga popup applet agar tetap terbuka"
+
+#: ../contents/ui/FullPopup.qml
+msgid "Charge time left:"
+msgstr "Waktu pengisian tersisa:"
+
+#: ../contents/ui/FullPopup.qml
+msgid "Battery time left:"
+msgstr "Waktu baterai tersisa:"
+
+#: ../contents/ui/FullPopup.qml
+msgid "Connected devices"
+msgstr "Perangkat yang tersambung"
+
+#: ../contents/ui/FullPopup.qml
+msgid "Apps blocking sleep / screen lock"
+msgstr "Aplikasi memblokir tidur / penguncian layar"
+
+#: ../contents/ui/FullPopup.qml
+msgid "Block sleep & screen lock"
+msgstr "Blokir tidur & penguncian layar"
+
+#: ../contents/ui/FullPopup.qml
+msgid "Power saver"
+msgstr "Penghemat daya"
+
+#: ../contents/ui/FullPopup.qml
+msgid "Balanced"
+msgstr "Seimbang"
+
+#: ../contents/ui/FullPopup.qml
+msgid "Performance"
+msgstr "Performa"
+
+#: ../contents/ui/FullPopup.qml
+msgid "Power settings..."
+msgstr "Pengaturan tenaga…"
+
+#: ../contents/ui/FullPopup.qml
+msgid "Apps blocking sleep / screen lock:"
+msgstr "Aplikasi yang memblokir tidur / penguncian layar:"
+
+#: ../contents/ui/main.qml
+msgid "Charging"
+msgstr "Mengisi daya"
+
+#: ../contents/ui/main.qml
+msgid "Fully charged"
+msgstr "Terisi penuh"
+
+#: ../contents/ui/main.qml
+msgid "Discharging"
+msgstr "Kehilangan daya"
+
+#: ../contents/ui/main.qml
+msgid "Not charging"
+msgstr "Tidak mengisi daya"
+
+#: ../contents/ui/main.qml
+msgid "Pending charge"
+msgstr "Pengisian daya yang tertunda"
+
+#: ../contents/ui/main.qml
+msgid "Pending discharge"
+msgstr "Kehilangan daya yang tertunda"
+
+#: ../contents/ui/main.qml
+msgid "Calculating..."
+msgstr "Mengkalkulasi…"
+
+#: ../contents/ui/main.qml
+msgid "Time until full: %1"
+msgstr "Waktu hingga penuh: %1"
+
+#: ../contents/ui/main.qml
+msgid "Time remaining: %1"
+msgstr "Waktu tersisa: %1"
