@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: betterbatterywidget\n"
 "Report-Msgid-Bugs-To: https://github.com/itsKhangQBit/BetterBatteryWidget\n"
-"POT-Creation-Date: 2026-11-30 10:08+0700\n"
+"POT-Creation-Date: 2027-01-01 17:13+0700\n"
 "PO-Revision-Date: 2026-08-24 13:26+0000\n"
 "Last-Translator: Vistaus <vistaus@noreply.codeberg.org>\n"
 "Language-Team: Dutch <https://translate.codeberg.org/projects/"
@@ -127,6 +127,10 @@ msgid "Weight"
 msgstr ""
 
 #: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Compatible weight"
+msgstr ""
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
 msgid "Italic"
 msgstr "Cursief"
 
@@ -161,6 +165,10 @@ msgstr "Pas de kleur aan op basis van het accuniveau"
 #: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
 msgid "Fixed color:"
 msgstr "Vaste kleur:"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Adaptive color based on system theme:"
+msgstr ""
 
 #: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
 msgid "Colors:"
