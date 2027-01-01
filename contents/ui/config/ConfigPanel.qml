@@ -16,7 +16,9 @@ ScrollView {
 
     property alias cfg_panelfontSize: panelfontSize.value
     property alias cfg_panelfontWeight: panelfontWeight.value
+    property alias cfg_compatpanelfontWeight: compatpanelfontWeight.checked
     property alias cfg_panelpercentColor: panelcolorPicker.color
+    property alias cfg_paneladaptiveColor: paneladaptiveColor.checked
     property alias cfg_panelfontItalic: panelfontItalic.checked
     property alias cfg_panelfontUnderline: panelfontUnderline.checked
     property alias cfg_paneliconSize: paneliconSize.value
@@ -151,7 +153,7 @@ ScrollView {
 
         RowLayout {
             PlasmaComponents.Label {
-                text: i18n("Percentage font family:")
+                text: i18n("Font family:")
             }
 
             PlasmaComponents.Button {
@@ -184,19 +186,22 @@ ScrollView {
                     id: panelfontWeight
                     from: 100
                     to: 900
-                    value: root.cfg_panelfontWeight
-                    stepSize: 100
+                    value: root.cfg_compatpanelfontWeight ? Math.round(root.cfg_panelfontWeight / 100) * 100 : root.cfg_panelfontWeight
+                    stepSize: root.cfg_compatpanelfontWeight ? 100 : 1
                     Layout.fillWidth: true
                     Layout.minimumWidth: 120
-                    snapMode: Slider.SnapOnRelease
                 }
                 PlasmaComponents.Label {
-                    text: panelfontWeight.value
+                    text: parseInt(panelfontWeight.value)
 
                     // reserves fixed width so the slider doesn't jitter as numbers change
                     Layout.minimumWidth: Kirigami.Units.gridUnit * 2
                     horizontalAlignment: Text.AlignRight
                 }
+            }
+            CheckBox {
+                id: compatpanelfontWeight
+                text: i18n("Compatible weight")
             }
             CheckBox {
                 id: panelfontItalic
@@ -249,6 +254,11 @@ ScrollView {
                 // save my color pls
                 onColorChanged: cfg_panelpercentColor = color.toString()
             }
+        }
+
+        CheckBox {
+            id: paneladaptiveColor
+            Kirigami.FormData.label: i18n("Adaptive color based on system theme:")
         }
 
         ColumnLayout {

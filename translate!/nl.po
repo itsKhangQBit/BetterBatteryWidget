@@ -7,169 +7,320 @@ msgid ""
 msgstr ""
 "Project-Id-Version: betterbatterywidget\n"
 "Report-Msgid-Bugs-To: https://github.com/itsKhangQBit/BetterBatteryWidget\n"
-"POT-Creation-Date: 2026-07-08 21:30+0700\n"
-"PO-Revision-Date: 2026-06-01 08:31+0000\n"
+"POT-Creation-Date: 2026-11-30 10:08+0700\n"
+"PO-Revision-Date: 2026-08-24 13:26+0000\n"
 "Last-Translator: Vistaus <vistaus@noreply.codeberg.org>\n"
 "Language-Team: Dutch <https://translate.codeberg.org/projects/"
-"betterbatterywidget_plasma/language-names/nl/>\n"
+"betterbatterywidget_plasma/languages/nl/>\n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.5\n"
+"X-Generator: Weblate 2026.8.1\n"
 
 #: ../metadata.desktop
 msgid "Better battery widget"
 msgstr "De betere accuwidget"
 
 #: ../contents/config/config.qml
-msgid "Appearance"
-msgstr "Vormgeving"
-
-#: ../contents/config/config.qml ../contents/ui/config/ConfigFeatures.qml
-msgid "Features"
-msgstr "Functies"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Applet panel appearance"
+msgid "Panel appearance"
 msgstr "Vormgeving op paneel"
 
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Percentage font family:"
-msgstr "Percentagelettertype:"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Default"
-msgstr "Standaard"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Percentage font size:"
-msgstr "Tekstgrootte:"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Percentage font formatting:"
-msgstr "Tekstopmaak:"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Bold"
-msgstr "Vetgedrukt"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Italic"
-msgstr "Cursief"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Underline"
-msgstr "Onderstrepen"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Percentage position:"
-msgstr "Percentagelocatie:"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Right"
-msgstr "Rechts"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Percentage font padding:"
-msgstr "Tekstopvulling:"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Percentage fixed color:"
-msgstr "Vaste percentagekleur:"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Enable dynamic percentage color"
-msgstr "Dynamische percentagekleuren gebruiken"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Custom dynamic color:"
-msgstr "Zelfgekozen dynamische kleuren:"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "High percentage"
-msgstr "Hoog accuniveau"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Midrange percentage"
-msgstr "Middelmatig accuniveau"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Low percentage"
-msgstr "Laag accuniveau"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Change color to Midrange when below:"
-msgstr "Kleur veranderen naar middelmatig indien onder de:"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Change color to Low when below:"
-msgstr "Kleur veranderen naar laag indien onder de:"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Icon size:"
-msgstr "Pictogramgrootte:"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Vertical battery icon"
-msgstr "Verticaal accupictogram gebruiken"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Show percentage"
-msgstr "Percentage tonen"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Show icon"
-msgstr "Pictogram tonen"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Applet popup appearance"
+#: ../contents/config/config.qml
+msgid "Popup appearance"
 msgstr "Pop-upvormgeving"
 
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Left"
-msgstr "Links"
+#: ../contents/config/config.qml
+msgid "Applet behavior"
+msgstr "Appletgedrag"
 
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Center"
-msgstr "Midden"
+#: ../contents/ui/config/ConfigBehavior.qml
+msgid "Time display"
+msgstr "Tijdweergave"
 
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Other customizations"
-msgstr "Overige aanpassingen"
+#: ../contents/ui/config/ConfigBehavior.qml
+msgid "Format:"
+msgstr "Opmaak:"
 
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Sleep blocking tab title font size:"
-msgstr "Tekstgrootte van slaaponderdrukkingstitel:"
+#: ../contents/ui/config/ConfigBehavior.qml
+msgid "Simplified time (omit leading zero hour)"
+msgstr "Vereenvoudigd (geen voorloopnul tonen)"
 
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Sleep blocking tab item font size:"
-msgstr "Tekstgrootte van slaaponderdrukkingsitem:"
-
-#: ../contents/ui/config/ConfigFeatures.qml
+#: ../contents/ui/config/ConfigBehavior.qml
 msgid "Add leading zero before:"
 msgstr "Voorloopnul toevoegen aan:"
 
-#: ../contents/ui/config/ConfigFeatures.qml
+#: ../contents/ui/config/ConfigBehavior.qml
 msgid "Hours"
 msgstr "Uren"
 
-#: ../contents/ui/config/ConfigFeatures.qml
+#: ../contents/ui/config/ConfigBehavior.qml
 msgid "Minutes"
 msgstr "Minuten"
 
-#: ../contents/ui/config/ConfigFeatures.qml
-msgid "Simplified time"
-msgstr "Eenvoudige tijdweergave"
+#: ../contents/ui/config/ConfigBehavior.qml
+msgid "Popup info"
+msgstr "Pop-upinformatie"
 
-#: ../contents/ui/config/ConfigFeatures.qml
-msgid "Enable time remaining"
+#: ../contents/ui/config/ConfigBehavior.qml
+msgid "Time remaining:"
+msgstr "Resterende tijd:"
+
+#: ../contents/ui/config/ConfigBehavior.qml
+msgid "Show estimated time remaining"
 msgstr "Resterende tijd tonen"
 
-#: ../contents/ui/config/ConfigFeatures.qml
-msgid "Enable battery health"
-msgstr "Gezondheidsstatus van accu tonen"
+#: ../contents/ui/config/ConfigBehavior.qml ../contents/ui/FullPopup.qml
+msgid "Battery health:"
+msgstr "Accugezondheid:"
+
+#: ../contents/ui/config/ConfigBehavior.qml
+msgid "Show battery health"
+msgstr "Accugezondheid tonen"
+
+#: ../contents/ui/config/ConfigBehavior.qml
+msgid "Peripherals"
+msgstr "Apparaten"
+
+#: ../contents/ui/config/ConfigBehavior.qml
+msgid "Peripheral batteries:"
+msgstr "Apparaataccu's:"
+
+#: ../contents/ui/config/ConfigBehavior.qml
+msgid ""
+"Show battery level of connected Bluetooth devices (mouse, keyboards,...)"
+msgstr ""
+"Toon het accuniveau van verbonden Bluetoothapparaten (muizen, toetsenborden, "
+"etc.)"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Percentage text"
+msgstr "Percentagetekst"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Show percentage:"
+msgstr "Percentage tonen:"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Show"
+msgstr "Tonen"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Font family:"
+msgstr "Lettertype:"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Default"
+msgstr "Standaard"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Font size:"
+msgstr "Tekstgrootte:"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Font style:"
+msgstr "Tekststijl:"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Weight"
+msgstr ""
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Italic"
+msgstr "Cursief"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Underline"
+msgstr "Onderstrepen"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Position:"
+msgstr "Locatie:"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Align to the right"
+msgstr "Rechts uitlijnen"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Padding:"
+msgstr "Opvulling:"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Percentage color"
+msgstr "Percentagekleur"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Dynamic color:"
+msgstr "Dynamische kleur:"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Change color based on battery level"
+msgstr "Pas de kleur aan op basis van het accuniveau"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Fixed color:"
+msgstr "Vaste kleur:"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Colors:"
+msgstr "Kleuren:"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "High"
+msgstr "Hoog"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Mid"
+msgstr "Gemiddeld"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Low"
+msgstr "Laag"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Switch to Mid color below:"
+msgstr "Gemiddelde kleur tonen onder de:"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "%"
+msgstr "%"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Switch to Low color below:"
+msgstr "Lage kleur tonen onder de:"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Icon"
+msgstr "Pictogram"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Show icon:"
+msgstr "Pictogram tonen:"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Icon size:"
+msgstr "Pictogramgrootte:"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Orientation:"
+msgstr "Oriëntatie:"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Vertical battery icon"
+msgstr "Verticaal accupictogram gebruiken"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Charging indicator"
+msgstr "Oplaadindicator"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Custom indicator:"
+msgstr "Ander soort indicator:"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Use a custom charging indicator"
+msgstr "Ander soort oplaadindicator tonen"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Color:"
+msgstr "Kleur:"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "(also used in the popup)"
+msgstr "(tevens van toepassing op de pop-up)"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Custom icon:"
+msgstr "Ander pictogram:"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Use a charging bolt instead of a plug"
+msgstr "Stroompictogram tonen in plaats van oplaadkabel"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Use a custom SVG path (overrides the previous option)"
+msgstr "Eigen svg-pictogram tonen (vorige optie negeren)"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Path:"
+msgstr "Locatie:"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid ""
+"Note: For a best-looking icon, you can shrink the SVG path so it fits in a "
+"6x6 box!"
+msgstr ""
+"Let op: voor het beste resultaat kun je de svg-locatie verkleinen om binnen "
+"een rooster van 6x6 te passen!"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "You can create your own SVG path here: "
+msgstr "Voeg hier je eigen svg-locatie toe: "
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Save! (or press Enter in the text filed)"
+msgstr "Opslaan! (of ga in het tekstvak staan en druk op enter)"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Rotate the indicator with the battery icon"
+msgstr "Indicator meedraaien met accupictogram"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "Left"
+msgstr "Links"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "Center"
+msgstr "Midden"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "Right"
+msgstr "Rechts"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "Battery health color"
+msgstr "Accugezondheidskleur"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "Great"
+msgstr "Gezond"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "Good"
+msgstr "Goed"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "Ok"
+msgstr "Redelijk"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "Bad"
+msgstr "Slecht"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "Switch to Good color below:"
+msgstr "Kleur van goede gezondheid tonen onder de:"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "Switch to Ok color below:"
+msgstr "Kleur van redelijke gezondheid tonen onder de:"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "Switch to Bad color below:"
+msgstr "Kleur van slechte gezondheid tonen onder de:"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "Sleep blocker tab"
+msgstr "Slaapstandonderdrukking"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "Title font size:"
+msgstr "Tekstgrootte van titel:"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "App list font size:"
+msgstr "Tekstgrootte van programmalijst:"
 
 #: ../contents/ui/FullPopup.qml
 msgid "Battery percentage"
@@ -183,15 +334,15 @@ msgstr "Terug"
 msgid "Keep applet popup open"
 msgstr "Pop-up geopend houden"
 
-#: ../contents/ui/FullPopup.qml
+#: ../contents/ui/FullPopup.qml ../contents/ui/main.qml
 msgid "Fully charged"
 msgstr "Volledig opgeladen"
 
-#: ../contents/ui/FullPopup.qml
+#: ../contents/ui/FullPopup.qml ../contents/ui/main.qml
 msgid "Charging"
 msgstr "Aan het opladen"
 
-#: ../contents/ui/FullPopup.qml
+#: ../contents/ui/FullPopup.qml ../contents/ui/main.qml
 msgid "Discharging"
 msgstr "Aan het ontladen"
 
@@ -204,8 +355,8 @@ msgid "Battery time left:"
 msgstr "Resterende accuduur:"
 
 #: ../contents/ui/FullPopup.qml
-msgid "Battery health:"
-msgstr "Accugezondheid:"
+msgid "Connected devices"
+msgstr "Verbonden apparaten"
 
 #: ../contents/ui/FullPopup.qml
 msgid "Block sleep & screen lock"
@@ -220,6 +371,18 @@ msgid "Power saving mode"
 msgstr "Energiebesparingsmodus"
 
 #: ../contents/ui/FullPopup.qml
+msgid "Power saver"
+msgstr "Energiebesparing"
+
+#: ../contents/ui/FullPopup.qml
+msgid "Balanced"
+msgstr "Gebalanceerd"
+
+#: ../contents/ui/FullPopup.qml
+msgid "Performance"
+msgstr "Prestaties"
+
+#: ../contents/ui/FullPopup.qml
 msgid "Power settings..."
 msgstr "Energie-instellingen..."
 
@@ -228,11 +391,106 @@ msgid "Apps blocking sleep / screen lock:"
 msgstr "Programma's die slapen/vergrendelen onderdrukken:"
 
 #: ../contents/ui/main.qml
+msgid "Not charging"
+msgstr "Niet aan het opladen"
+
+#: ../contents/ui/main.qml
+msgid "Pending charge"
+msgstr "In afwachting van opladen"
+
+#: ../contents/ui/main.qml
+msgid "Pending discharge"
+msgstr "In afwachting van ontladen"
+
+#: ../contents/ui/main.qml
 msgid "Calculating..."
 msgstr "Bezig met berekenen..."
 
-#~ msgid "Panel appearance"
+#: ../contents/ui/main.qml
+msgid "Time until full: %1"
+msgstr "Opgeladen over %1"
+
+#: ../contents/ui/main.qml
+msgid "Time remaining: %1"
+msgstr "Resterende tijd: %1"
+
+#~ msgid "Bold"
+#~ msgstr "Vetgedrukt"
+
+#~ msgid "Features"
+#~ msgstr "Functies"
+
+#~ msgid "Simplified time"
+#~ msgstr "Eenvoudige tijdweergave"
+
+#~ msgid "Enable time remaining"
+#~ msgstr "Resterende tijd tonen"
+
+#~ msgid "Enable battery health"
+#~ msgstr "Gezondheidsstatus van accu tonen"
+
+#~ msgid "Appearance"
+#~ msgstr "Vormgeving"
+
+#~ msgid "Applet panel appearance"
 #~ msgstr "Vormgeving op paneel"
+
+#~ msgid "Percentage font family:"
+#~ msgstr "Percentagelettertype:"
+
+#~ msgid "Percentage font size:"
+#~ msgstr "Tekstgrootte:"
+
+#~ msgid "Percentage font formatting:"
+#~ msgstr "Tekstopmaak:"
+
+#~ msgid "Percentage position:"
+#~ msgstr "Percentagelocatie:"
+
+#~ msgid "Percentage font padding:"
+#~ msgstr "Tekstopvulling:"
+
+#~ msgid "Percentage fixed color:"
+#~ msgstr "Vaste percentagekleur:"
+
+#~ msgid "Enable dynamic percentage color"
+#~ msgstr "Dynamische percentagekleuren gebruiken"
+
+#~ msgid "Custom dynamic color:"
+#~ msgstr "Zelfgekozen dynamische kleuren:"
+
+#~ msgid "High percentage"
+#~ msgstr "Hoog accuniveau"
+
+#~ msgid "Midrange percentage"
+#~ msgstr "Middelmatig accuniveau"
+
+#~ msgid "Low percentage"
+#~ msgstr "Laag accuniveau"
+
+#~ msgid "Change color to Midrange when below:"
+#~ msgstr "Kleur veranderen naar middelmatig indien onder de:"
+
+#~ msgid "Change color to Low when below:"
+#~ msgstr "Kleur veranderen naar laag indien onder de:"
+
+#~ msgid "Show percentage"
+#~ msgstr "Percentage tonen"
+
+#~ msgid "Show icon"
+#~ msgstr "Pictogram tonen"
+
+#~ msgid "Applet popup appearance"
+#~ msgstr "Pop-upvormgeving"
+
+#~ msgid "Other customizations"
+#~ msgstr "Overige aanpassingen"
+
+#~ msgid "Sleep blocking tab title font size:"
+#~ msgstr "Tekstgrootte van slaaponderdrukkingstitel:"
+
+#~ msgid "Sleep blocking tab item font size:"
+#~ msgstr "Tekstgrootte van slaaponderdrukkingsitem:"
 
 #~ msgid "Block sleep"
 #~ msgstr "Slaapstand onderdrukken"

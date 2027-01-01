@@ -14,6 +14,16 @@ Item {
     property int ispwrSave: 0 // we can also use int for bool: false is 0, true is 1 (this will be used for the TLP switch)
     property var widgetdata: root
     property alias exec: exec
+    property string powerexec: ""
+    property string percentcolor: {
+                    if (plasmoid.configuration.paneladaptiveColor) return Kirigami.Theme.textColor;
+                    if (!plasmoid.configuration.popupcustomcolor) return plasmoid.configuration.popuppercentColor || Kirigami.Theme.textColor;
+                    let percentInt = parseInt(widgetdata.percent, 10)
+                    if (isNaN(percentInt)) return "#FFFFFF" // what the hell is the percentage
+                        if (percentInt >= plasmoid.configuration.popupMidpercent) return plasmoid.configuration.popupdynamicHighcolor // still going strong
+                            if (percentInt >= plasmoid.configuration.popupLowpercent) return plasmoid.configuration.popupdynamicMidcolor
+                                return plasmoid.configuration.popupdynamicLowcolor // go charge, emergencyyyyyy
+                }
 
     implicitWidth: Math.max(headers.implicitWidth, mainLayout.implicitWidth)
     implicitHeight: mainLayout.implicitHeight + headers.implicitHeight
@@ -48,14 +58,18 @@ Item {
         connectedSources: []
         interval: 5000
         onNewData: {
-            var output = data["stdout"] || "";
+            powerexec = data["stdout"].trim() || "";
             // if TLP, choose pwrmgrBackend as tlp, otherwise choose power-profiles-deamon
-            if (output.includes("/usr/sbin/tlp") || output.includes("/usr/bin/tlp")) {
+            // i'm lucky to include else if before, so this tuned addition ain't that much of a hassle
+            if (powerexec.includes("tlp")) {
                 pwrmgrBackend = "tlp";
                 batStatus.runCMD("tlp-stat -s | grep 'Mode'");
-            } else if (output.includes("/usr/bin/powerprofilesctl")) {
+            } else if (powerexec.includes("powerprofilesctl")) {
                 pwrmgrBackend = "ppd";
-                batStatus.runCMD("powerprofilesctl list | grep '*'");
+                batStatus.runCMD(powerexec + " list | grep '*'");
+            } else if (powerexec.includes("tuned-adm")) {
+                pwrmgrBackend = "tuned";
+                batStatus.runCMD(powerexec + " active");
             }
         }
 
@@ -100,6 +114,14 @@ Item {
                 } else if (output.includes("performance")) {
                     popupRoot.ispwrSave = 2;
                 }
+            } else if (sourceName.includes("tuned-adm") ) {
+                if (output.includes("powersave")) {
+                    popupRoot.ispwrSave = 0;
+                } else if (output.includes("balanced")) {
+                    popupRoot.ispwrSave = 1;
+                } else if (output.includes("performance")) {
+                    popupRoot.ispwrSave = 2;
+                }
             }
         }
 
@@ -112,6 +134,7 @@ Item {
         // is there TLP or power-profiles-daemon
         popupRoot.exec.runCMD("which tlp");
         popupRoot.exec.runCMD("which powerprofilesctl");
+        popupRoot.batMgr.check("which tuned-adm");
         sleepBlockerRoot.chkCafeStat();
         sleepBlockerRoot.getBlockerList();
         widgetdata.exec.runCMD("upower -i $(upower -e | grep battery | head -n 1) | awk '/capacity/ {print $2}' | tr -d ' %' | tr ',' '.'");
@@ -133,6 +156,9 @@ Item {
         else if (pwrmgrBackend === "ppd") {
             let profile = ["power-saver", "balanced", "performance"]
             execdisconn.runCMD("powerprofilesctl set " + profile[state]);
+        } else if (pwrmgrBackend === "tuned") {
+            let profile = ["powersave", "balanced", "throughput-performance"]
+            batSet.set("tuned-adm profile " + profile[state]);
         }
         // if no pwrmgrBackend, just log cause we can't set anything
         else {
@@ -207,6 +233,7 @@ Item {
                         text: widgetdata.percent + "%"
                         font.bold: true
                         font.pixelSize: 16
+                        color: percentcolor
                     }
                 }
             }
@@ -297,15 +324,8 @@ Item {
                     if (isNaN(percentInt)) return 0.8;
                     return 1
                 }
-                color: {
-                    if (!plasmoid.configuration.popupcustomcolor) return plasmoid.configuration.popuppercentColor || Kirigami.Theme.textColor;
-                    let percentInt = parseInt(widgetdata.percent, 10)
-                    if (isNaN(percentInt)) return "#FFFFFF" // what the hell is the percentage
-                        if (percentInt >= plasmoid.configuration.popupMidpercent) return plasmoid.configuration.popupdynamicHighcolor // still going strong
-                            if (percentInt >= plasmoid.configuration.popupLowpercent) return plasmoid.configuration.popupdynamicMidcolor
-                                return plasmoid.configuration.popupdynamicLowcolor // go charge, emergencyyyyyy
-                }
-                font.weight: plasmoid.configuration.popupfontWeight
+                color: percentcolor
+                font.weight: parseInt(plasmoid.configuration.popupfontWeight)
                 font.italic: plasmoid.configuration.popupfontItalic
                 font.underline: plasmoid.configuration.popupfontUnderline
                 font.family: plasmoid.configuration.popupfontFamily || Kirigami.Theme.defaultFont.family
@@ -471,7 +491,7 @@ Item {
 
             // slider for pwr profiles (ppd)
             ColumnLayout {
-                visible: popupRoot.pwrmgrBackend === "ppd"
+                visible: (popupRoot.pwrmgrBackend === "ppd" || popupRoot.pwrmgrBackend === "tuned")
 
                 Layout.fillWidth: true
 
@@ -479,26 +499,29 @@ Item {
                     Layout.fillWidth: true
 
                     Kirigami.Icon {
-                        Layout.alignment: Qt.AlignLeft
-                        Layout.preferredWidth: 22
-                        Layout.preferredHeight: 22
-                        source: "battery-profile-performance"
+                        Layout.alignment: Qt.AlignRight
+                        Layout.preferredWidth: 16 // make it in sync with tlp switch
+                        Layout.preferredHeight: 16
+                        source: "battery-profile-performance-symbolic" // maybe not dynamic, because there might not be a "battery-profile-balanced" icon
                     }
 
                     PlasmaComponents.Label {
-                        text: i18n("Power saving mode")
+                        text: {
+                            let labels = [i18n("Power saver"), i18n("Balanced"), i18n("Performance")]
+                            return labels[popupRoot.ispwrSave] || labels[1]
+                        }
                     }
                 }
 
                 PlasmaComponents.Slider {
                     Layout.fillWidth: true
-                    enabled: popupRoot.pwrmgrBackend === "ppd"
+                    enabled: (popupRoot.pwrmgrBackend === "ppd" || popupRoot.pwrmgrBackend === "tuned")
                     from: 0
                     to: 2
-                    value: (typeof ispwrSave === "number") ? popupRoot.ispwrSave : 0;
+                    value: (popupRoot.pwrmgrBackend === "ppd" || popupRoot.pwrmgrBackend === "tuned") ? popupRoot.ispwrSave : 0;
                     stepSize: 1
-                    onMoved: {
-                        popupRoot.batSaver(value);
+                    onPressedChanged: {
+                        if(!pressed) popupRoot.batSaver(value);
                     }
                 }
 

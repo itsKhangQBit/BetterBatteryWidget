@@ -28,13 +28,29 @@ Item {
 
     Plasmoid.hideOnWindowDeactivate: !plasmoid.configuration.pinned // had to link with the xml so that it works
 
-
     //holy code, thanks @yuridival! (on github)
     Plasmoid.toolTipMainText: root.percent + "%"
     Plasmoid.toolTipSubText: {
         let lines = [stateText()]
         if (root.state !== "FullyCharged") lines.push(timeText())
             return lines.join("\n")
+    }
+
+    function stateText() {
+        switch (root.state) {
+            case "Charging": return i18n("Charging")
+            case "FullyCharged": return i18n("Fully charged")
+            case "Discharging": return i18n("Discharging")
+            case "NoCharge": return i18n("Not charging")
+            case "PendingCharge": return i18n("Pending charge")
+            case "PendingDischarge": return i18n("Pending discharge")
+            default: return root.isCharge ? i18n("Charging") : i18n("Discharging")
+        }
+    }
+
+    function timeText() {
+        if (root.timeleft === i18n("Calculating...")) return root.timeleft
+            return root.isCharge ? i18n("Time until full: %1", root.timeleft) : i18n("Time remaining: %1", root.timeleft)
     }
 
     // we have to set a timer so that it actually updates fast
@@ -108,6 +124,7 @@ Item {
                 text: root.percent + "%"
                 font.pixelSize: plasmoid.configuration.panelfontSize
                 color: {
+                    if (plasmoid.configuration.paneladaptiveColor) return Kirigami.Theme.textColor;
                     if (!plasmoid.configuration.panelcustomcolor) return plasmoid.configuration.panelpercentColor || Kirigami.Theme.textColor;
                     let percentInt = parseInt(root.percent, 10)
                     if (isNaN(percentInt)) return "#FFFFFF" // what the hell is the percentage
@@ -117,7 +134,7 @@ Item {
                 }
                 font.italic: plasmoid.configuration.panelfontItalic
                 font.underline: plasmoid.configuration.panelfontUnderline
-                font.weight: plasmoid.configuration.panelfontWeight
+                font.weight: parseInt(plasmoid.configuration.panelfontWeight, 10)
                 font.family: plasmoid.configuration.panelfontFamily || Kirigami.Theme.defaultFont.family
                 width: opacity > 0 ? implicitWidth : 0
                 z: 1

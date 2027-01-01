@@ -16,7 +16,9 @@ ScrollView {
 
     property alias cfg_popupfontSize: popupfontSize.value
     property alias cfg_popupfontWeight: popupfontWeight.value
+    property alias cfg_compatpopupfontWeight: compatpopupfontWeight.checked
     property alias cfg_popuppercentColor: popupcolorPicker.color
+    property alias cfg_popupadaptiveColor: popupadaptiveColor.checked
     property alias cfg_popupfontItalic: popupfontItalic.checked
     property alias cfg_popupfontUnderline: popupfontUnderline.checked
     property alias cfg_popuppercentPos: popupposSlider.value
@@ -162,7 +164,7 @@ ScrollView {
 
         RowLayout {
             Kirigami.FormData.label: i18n("Font style:")
-            RowLayout {
+            ColumnLayout {
                 PlasmaComponents.Label {
                     text: i18n("Weight")
                 }
@@ -171,13 +173,13 @@ ScrollView {
                     id: popupfontWeight
                     from: 100
                     to: 900
-                    stepSize: 100
+                    value: root.cfg_compatpopupfontWeight ? Math.round(root.cfg_popupfontWeight / 100) * 100 : root.cfg_popupfontWeight
+                    stepSize: root.cfg_compatpopupfontWeight ? 100 : 1
                     Layout.fillWidth: true
                     Layout.minimumWidth: 120
-                    snapMode: Slider.SnapOnRelease
                 }
                 PlasmaComponents.Label {
-                    text: popupfontWeight.value
+                    text: parseInt(popupfontWeight.value, 10)
 
                     // reserves fixed width so the slider doesn't jitter as numbers change
                     Layout.minimumWidth: Kirigami.Units.gridUnit * 2
@@ -187,6 +189,10 @@ ScrollView {
             CheckBox {
                 id: popupfontItalic
                 text: i18n("Italic")
+            }
+            CheckBox {
+                id: compatpopupfontWeight
+                text: i18n("Compatible weight")
             }
             CheckBox {
                 id: popupfontUnderline
@@ -263,6 +269,11 @@ ScrollView {
                 color: plasmoid.configuration.popuppercentColor
                 onColorChanged: cfg_popuppercentColor = color.toString()
             }
+        }
+
+        CheckBox {
+            id: popupadaptiveColor
+            Kirigami.FormData.label: i18n("Adaptive color based on system theme:")
         }
 
         ColumnLayout {

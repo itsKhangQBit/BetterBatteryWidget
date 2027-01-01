@@ -3,171 +3,324 @@
 # This file is distributed under the same license as the betterbatterywidget package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: betterbatterywidget\n"
 "Report-Msgid-Bugs-To: https://github.com/itsKhangQBit/BetterBatteryWidget\n"
-"POT-Creation-Date: 2026-07-08 21:30+0700\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: AnVenecoGM <aorlando90@outlook.es>\n"
-"Language-Team: Spanish <LL@li.org>\n"
+"POT-Creation-Date: 2026-11-30 10:08+0700\n"
+"PO-Revision-Date: 2026-08-24 13:26+0000\n"
+"Last-Translator: gallegonovato <gallegonovato@noreply.codeberg.org>\n"
+"Language-Team: Spanish <https://translate.codeberg.org/projects/"
+"betterbatterywidget_plasma/languages/es/>\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.8.1\n"
 
 #: ../metadata.desktop
 msgid "Better battery widget"
-msgstr "Indicador de batería mejorado"
+msgstr "Widget de batería mejorado"
 
 #: ../contents/config/config.qml
-msgid "Appearance"
-msgstr "Apariencia"
+msgid "Panel appearance"
+msgstr "Apariencia del panel"
 
-#: ../contents/config/config.qml ../contents/ui/config/ConfigFeatures.qml
-msgid "Features"
-msgstr "Funciones"
+#: ../contents/config/config.qml
+msgid "Popup appearance"
+msgstr "Apariencia de la ventana emergente"
 
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Applet panel appearance"
-msgstr "Apariencia del panel del applet"
+#: ../contents/config/config.qml
+msgid "Applet behavior"
+msgstr "Funcionamiento de la miniaplicación"
 
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Percentage font family:"
-msgstr "Tipografía del porcentaje:"
+#: ../contents/ui/config/ConfigBehavior.qml
+msgid "Time display"
+msgstr "Visualización de la hora"
 
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Default"
-msgstr "Predeterminada"
+#: ../contents/ui/config/ConfigBehavior.qml
+msgid "Format:"
+msgstr "Formato:"
 
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Percentage font size:"
-msgstr "Tamaño de la fuente:"
+#: ../contents/ui/config/ConfigBehavior.qml
+msgid "Simplified time (omit leading zero hour)"
+msgstr "Hora simplificada (omitir cero inicial)"
 
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Percentage font formatting:"
-msgstr "Formato de la fuente:"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Bold"
-msgstr "Negrita"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Italic"
-msgstr "Cursiva"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Underline"
-msgstr "Subrayado"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Percentage position:"
-msgstr "Posición del porcentaje:"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Right"
-msgstr "Derecha"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Percentage font padding:"
-msgstr "Espaciado del porcentaje:"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Percentage fixed color:"
-msgstr "Color del porcentaje:"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Enable dynamic percentage color"
-msgstr "Habilitar color de porcentaje dinámico"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Custom dynamic color:"
-msgstr "Color dinámico personalizado:"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "High percentage"
-msgstr "Alto porcentaje"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Midrange percentage"
-msgstr "Porcentaje intermedio"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Low percentage"
-msgstr "Bajo porcentaje"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Change color to Midrange when below:"
-msgstr "Cambiar color de porcentaje intermedio si es menor de:"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Change color to Low when below:"
-msgstr "Cambiar color de bajo porcentaje si es menor de:"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Icon size:"
-msgstr "Tamaño del icono:"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Vertical battery icon"
-msgstr "Icono de batería vertical"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Show percentage"
-msgstr "Mostrar porcentaje"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Show icon"
-msgstr "Mostrar icono"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Applet popup appearance"
-msgstr "Apariencia de la ventana del applet"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Left"
-msgstr "Izquierda"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Center"
-msgstr "Centro"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Other customizations"
-msgstr "Otras personalizaciones"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Sleep blocking tab title font size:"
-msgstr "Tamaño de fuente del título de bloqueo de suspensión:"
-
-#: ../contents/ui/config/ConfigAppearance.qml
-msgid "Sleep blocking tab item font size:"
-msgstr "Tamaño de fuente de los elementos de bloqueo de suspensión:"
-
-#: ../contents/ui/config/ConfigFeatures.qml
+#: ../contents/ui/config/ConfigBehavior.qml
 msgid "Add leading zero before:"
 msgstr "Añadir un cero inicial antes de:"
 
-#: ../contents/ui/config/ConfigFeatures.qml
+#: ../contents/ui/config/ConfigBehavior.qml
 msgid "Hours"
 msgstr "Horas"
 
-#: ../contents/ui/config/ConfigFeatures.qml
+#: ../contents/ui/config/ConfigBehavior.qml
 msgid "Minutes"
 msgstr "Minutos"
 
-#: ../contents/ui/config/ConfigFeatures.qml
-msgid "Simplified time"
-msgstr "Tiempo simplificado"
+#: ../contents/ui/config/ConfigBehavior.qml
+msgid "Popup info"
+msgstr "Información de la ventana emergente"
 
-#: ../contents/ui/config/ConfigFeatures.qml
-msgid "Enable time remaining"
-msgstr "Habilitar tiempo restante"
+#: ../contents/ui/config/ConfigBehavior.qml
+msgid "Time remaining:"
+msgstr "Tiempo restante:"
 
-#: ../contents/ui/config/ConfigFeatures.qml
-msgid "Enable battery health"
-msgstr "Habilitar salud de la batería"
+#: ../contents/ui/config/ConfigBehavior.qml
+msgid "Show estimated time remaining"
+msgstr "Mostrar el tiempo estimado restante"
+
+#: ../contents/ui/config/ConfigBehavior.qml ../contents/ui/FullPopup.qml
+msgid "Battery health:"
+msgstr "Salud de la batería:"
+
+#: ../contents/ui/config/ConfigBehavior.qml
+msgid "Show battery health"
+msgstr "Mostrar el estado de la batería"
+
+#: ../contents/ui/config/ConfigBehavior.qml
+msgid "Peripherals"
+msgstr "Periféricos"
+
+#: ../contents/ui/config/ConfigBehavior.qml
+msgid "Peripheral batteries:"
+msgstr "Carga de los periféricos:"
+
+#: ../contents/ui/config/ConfigBehavior.qml
+msgid ""
+"Show battery level of connected Bluetooth devices (mouse, keyboards,...)"
+msgstr ""
+"Mostrar el nivel de batería de los dispositivos Bluetooth conectados (ratón, "
+"teclados, etc.)"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Percentage text"
+msgstr "Mostrar porcentaje"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Show percentage:"
+msgstr "Mostrar porcentaje:"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Show"
+msgstr "Mostrar"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Font family:"
+msgstr "Tipografía:"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Default"
+msgstr "Predeterminada"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Font size:"
+msgstr "Tamaño de la letra:"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Font style:"
+msgstr "Estilo de letra:"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Weight"
+msgstr ""
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Italic"
+msgstr "Cursiva"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Underline"
+msgstr "Subrayado"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Position:"
+msgstr "Posición:"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Align to the right"
+msgstr "Alinear a la derecha"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Padding:"
+msgstr "Relleno:"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Percentage color"
+msgstr "Color del porcentaje"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Dynamic color:"
+msgstr "Colores dinámicos:"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Change color based on battery level"
+msgstr "Cambiar el color en función del nivel de batería"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Fixed color:"
+msgstr "Color estático:"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Colors:"
+msgstr "Colores:"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "High"
+msgstr "Alto"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Mid"
+msgstr "Medio"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Low"
+msgstr "Bajo"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Switch to Mid color below:"
+msgstr "Cambiar a color medio por debajo de:"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "%"
+msgstr "%"
+
+#: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+msgid "Switch to Low color below:"
+msgstr "Cambiar a color bajo por debajo de:"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Icon"
+msgstr "Icono"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Show icon:"
+msgstr "Mostrar icono:"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Icon size:"
+msgstr "Tamaño del icono:"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Orientation:"
+msgstr "Orientación:"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Vertical battery icon"
+msgstr "Icono de batería en vertical"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Charging indicator"
+msgstr "Indicador de carga"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Custom indicator:"
+msgstr "Indicador personalizado:"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Use a custom charging indicator"
+msgstr "Utilice un indicador de carga personalizado"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Color:"
+msgstr "Color:"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "(also used in the popup)"
+msgstr "(También se utiliza en la ventana emergente)"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Custom icon:"
+msgstr "Icono personalizado:"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Use a charging bolt instead of a plug"
+msgstr "Cambiar el icono de un enchufe a un rayo durante la carga"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Use a custom SVG path (overrides the previous option)"
+msgstr "Utilizar una ruta SVG personalizada (anula la opción anterior)"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Path:"
+msgstr "Ruta:"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid ""
+"Note: For a best-looking icon, you can shrink the SVG path so it fits in a "
+"6x6 box!"
+msgstr ""
+"Nota: Para que el icono quede lo mejor posible, ¡puedes reducir el trazado "
+"SVG para que quepa en un recuadro de 6x6!"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "You can create your own SVG path here: "
+msgstr "Puedes crear tu propia ruta SVG aquí: "
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Save! (or press Enter in the text filed)"
+msgstr "¡Guardar! (o presiona Enter en el campo de texto)"
+
+#: ../contents/ui/config/ConfigPanel.qml
+msgid "Rotate the indicator with the battery icon"
+msgstr "Gira el indicador con el icono de la batería"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "Left"
+msgstr "Izquierda"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "Center"
+msgstr "Centro"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "Right"
+msgstr "Derecha"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "Battery health color"
+msgstr "Color que indica el estado de la batería"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "Great"
+msgstr "Genial"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "Good"
+msgstr "Buena"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "Ok"
+msgstr "Correcta"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "Bad"
+msgstr "Crítico"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "Switch to Good color below:"
+msgstr "Cambia al color correcto a continuación:"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "Switch to Ok color below:"
+msgstr "Cambia al color Aceptar a continuación:"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "Switch to Bad color below:"
+msgstr "Cambiar al color de estado crítico a continuación:"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "Sleep blocker tab"
+msgstr "Pestaña de bloqueo de suspensión"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "Title font size:"
+msgstr "Tamaño de letra del título:"
+
+#: ../contents/ui/config/ConfigPopup.qml
+msgid "App list font size:"
+msgstr "Tamaño de letra de la lista de aplicaciones:"
 
 #: ../contents/ui/FullPopup.qml
 msgid "Battery percentage"
@@ -181,15 +334,15 @@ msgstr "Atrás"
 msgid "Keep applet popup open"
 msgstr "Mantener ventana del applet abierta"
 
-#: ../contents/ui/FullPopup.qml
+#: ../contents/ui/FullPopup.qml ../contents/ui/main.qml
 msgid "Fully charged"
 msgstr "Completamente cargado"
 
-#: ../contents/ui/FullPopup.qml
+#: ../contents/ui/FullPopup.qml ../contents/ui/main.qml
 msgid "Charging"
 msgstr "Cargando"
 
-#: ../contents/ui/FullPopup.qml
+#: ../contents/ui/FullPopup.qml ../contents/ui/main.qml
 msgid "Discharging"
 msgstr "Descargándose"
 
@@ -202,8 +355,8 @@ msgid "Battery time left:"
 msgstr "Tiempo de batería restante:"
 
 #: ../contents/ui/FullPopup.qml
-msgid "Battery health:"
-msgstr "Salud de la batería:"
+msgid "Connected devices"
+msgstr "Dispositivos conectados"
 
 #: ../contents/ui/FullPopup.qml
 msgid "Block sleep & screen lock"
@@ -218,6 +371,18 @@ msgid "Power saving mode"
 msgstr "Modo ahorro de energía"
 
 #: ../contents/ui/FullPopup.qml
+msgid "Power saver"
+msgstr "Ahorro de energía"
+
+#: ../contents/ui/FullPopup.qml
+msgid "Balanced"
+msgstr "Equilibrado"
+
+#: ../contents/ui/FullPopup.qml
+msgid "Performance"
+msgstr "Alto rendimiento"
+
+#: ../contents/ui/FullPopup.qml
 msgid "Power settings..."
 msgstr "Ajustes de energía..."
 
@@ -226,5 +391,103 @@ msgid "Apps blocking sleep / screen lock:"
 msgstr "Aplicaciones que impiden la suspensión / bloqueo:"
 
 #: ../contents/ui/main.qml
+msgid "Not charging"
+msgstr "No se carga"
+
+#: ../contents/ui/main.qml
+msgid "Pending charge"
+msgstr "Carga pendiente"
+
+#: ../contents/ui/main.qml
+msgid "Pending discharge"
+msgstr "Descarga pendiente"
+
+#: ../contents/ui/main.qml
 msgid "Calculating..."
 msgstr "Calculando..."
+
+#: ../contents/ui/main.qml
+msgid "Time until full: %1"
+msgstr "Tiempo hasta carga completa: %1"
+
+#: ../contents/ui/main.qml
+msgid "Time remaining: %1"
+msgstr "Tiempo restante: %1"
+
+#~ msgid "Bold"
+#~ msgstr "Negrita"
+
+#~ msgid "Features"
+#~ msgstr "Funciones"
+
+#~ msgid "Simplified time"
+#~ msgstr "Tiempo simplificado"
+
+#~ msgid "Enable time remaining"
+#~ msgstr "Habilitar tiempo restante"
+
+#~ msgid "Enable battery health"
+#~ msgstr "Habilitar salud de la batería"
+
+#~ msgid "Appearance"
+#~ msgstr "Apariencia"
+
+#~ msgid "Applet panel appearance"
+#~ msgstr "Apariencia del panel del applet"
+
+#~ msgid "Percentage font family:"
+#~ msgstr "Tipografía del porcentaje:"
+
+#~ msgid "Percentage font size:"
+#~ msgstr "Tamaño de la fuente:"
+
+#~ msgid "Percentage font formatting:"
+#~ msgstr "Formato de la fuente:"
+
+#~ msgid "Percentage position:"
+#~ msgstr "Posición del porcentaje:"
+
+#~ msgid "Percentage font padding:"
+#~ msgstr "Espaciado del porcentaje:"
+
+#~ msgid "Percentage fixed color:"
+#~ msgstr "Color del porcentaje:"
+
+#~ msgid "Enable dynamic percentage color"
+#~ msgstr "Habilitar color de porcentaje dinámico"
+
+#~ msgid "Custom dynamic color:"
+#~ msgstr "Color dinámico personalizado:"
+
+#~ msgid "High percentage"
+#~ msgstr "Alto porcentaje"
+
+#~ msgid "Midrange percentage"
+#~ msgstr "Porcentaje intermedio"
+
+#~ msgid "Low percentage"
+#~ msgstr "Bajo porcentaje"
+
+#~ msgid "Change color to Midrange when below:"
+#~ msgstr "Cambiar color de porcentaje intermedio si es menor de:"
+
+#~ msgid "Change color to Low when below:"
+#~ msgstr "Cambiar color de bajo porcentaje si es menor de:"
+
+#~ msgid "Show percentage"
+#~ msgstr "Mostrar porcentaje"
+
+#~ msgid "Show icon"
+#~ msgstr "Mostrar icono"
+
+#~ msgid "Applet popup appearance"
+#~ msgstr "Apariencia de la ventana del applet"
+
+#~ msgid "Other customizations"
+#~ msgstr "Otras personalizaciones"
+
+#~ msgid "Sleep blocking tab title font size:"
+#~ msgstr "Tamaño de fuente del título de bloqueo de suspensión:"
+
+#~ msgid "Sleep blocking tab item font size:"
+#~ msgstr "Tamaño de fuente de los elementos de bloqueo de suspensión:"
