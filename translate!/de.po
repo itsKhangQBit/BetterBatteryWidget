@@ -9,7 +9,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2027-01-01 17:12+0700\n"
 "PO-Revision-Date: 2027-01-01 15:45+0000\n"
-"Last-Translator: chschmidt <chschmidt@noreply.codeberg.org>\n"
+"Last-Translator: itsKhangQBit <itskhangqbit@noreply.codeberg.org>\n"
 "Language-Team: German <https://translate.codeberg.org/projects/"
 "betterbatterywidget_plasma/languages/de/>\n"
 "Language: de\n"
@@ -122,8 +122,9 @@ msgid "Font style:"
 msgstr "Schriftstil:"
 
 #: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
+#, fuzzy
 msgid "Weight"
-msgstr ""
+msgstr "Rechts"
 
 #: ../contents/ui/config/ConfigPanel.qml ../contents/ui/config/ConfigPopup.qml
 msgid "Italic"
